@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title id="p-title">Product — Atelier Die Form</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script async src="https://cdn.snipcart.com/themes/v3.6.0/default/snipcart.js"></script>
+  <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.6.0/default/snipcart.css" />
+  <div id="snipcart" data-config-modal-style="side" hidden data-api-key="NDZmMTU1ODEtZDc3Yi00YjYzLTg3ZWItZTdlY2JkOGZhZjY3NjM4OTUyODIxMTExMDcyNTQz"></div>
+</head>
+<body>
+  <header class="site-header container">
+    <a class="brand" href="/">Atelier Die Form</a>
+    <nav class="nav">
+      <button class="snipcart-customer-signin navlink">Account</button>
+      <a class="navlink" href="/about.html">About</a>
+      <a class="navlink" href="/faq.html">FAQ</a>
+      <button class="cart snipcart-checkout navlink">Cart (<span class="snipcart-items-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main class="container product-layout" id="product-root" aria-live="polite"></main>
+
+  <footer class="site-footer container">
+    <div class="muted">© <span id="yy2"></span> Atelier Die Form</div>
+    <div class="right"><a class="navlink" href="/policies.html#returns">Returns</a> · <a class="navlink" href="/policies.html#repairs">Repairs</a></div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+  <script>document.getElementById('yy2').textContent = new Date().getFullYear()</script>
+</body>
+</html>

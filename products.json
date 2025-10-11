@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "slug": "piece-001",
+      "title": "Piece 001",
+      "price": 180,
+      "currency": "CHF",
+      "inStock": true,
+      "preorder": false,
+      "isOneOf": true,
+      "isMadeToOrder": false,
+      "categories": [
+        "wearables",
+        "goods",
+        "wool",
+        "mid layers",
+        "one-of"
+      ],
+      "filters": [
+        "Wool",
+        "Mid Layer",
+        "Modular",
+        "One-of"
+      ],
+      "materials": [
+        "Wool"
+      ],
+      "images": [
+        "/img/product-1.gif"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        },
+        {
+          "name": "Finish",
+          "values": [
+            "Raw",
+            "Bound edge"
+          ]
+        }
+      ],
+      "description": "One-of wearable/good."
+    },
+    {
+      "slug": "piece-002",
+      "title": "Piece 002",
+      "price": 120,
+      "currency": "CHF",
+      "inStock": true,
+      "preorder": true,
+      "isOneOf": false,
+      "isMadeToOrder": true,
+      "categories": [
+        "accessories",
+        "silver",
+        "made-to-order"
+      ],
+      "filters": [
+        "Made-to-Order",
+        "Silver"
+      ],
+      "materials": [
+        "Silver"
+      ],
+      "images": [
+        "/img/product-2.gif"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "Custom"
+          ]
+        }
+      ],
+      "description": "Made-to-order accessory."
+    }
+  ]
+}

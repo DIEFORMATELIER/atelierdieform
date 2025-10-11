@@ -1,0 +1,59 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "img"
+public_folder: "/img"
+collections:
+  - name: "data"
+    label: "Store Data"
+    files:
+      - name: "products"
+        label: "Products"
+        file: "data/products.json"
+        description: "Drag to reorder. Click a product to edit."
+        fields:
+          - label: "Products"
+            name: "products"
+            widget: "list"
+            allow_add: true
+            collapsed: true
+            summary: "{{fields.title}} — {{fields.price}} {{fields.currency}}"
+            fields:
+              - {label: "Slug", name: "slug", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Price", name: "price", widget: "number", value_type: "float", min: 0}
+              - {label: "Currency", name: "currency", widget: "string", default: "CHF"}
+              - {label: "In Stock", name: "inStock", widget: "boolean", default: true}
+              - {label: "Preorder", name: "preorder", widget: "boolean", default: false}
+              - {label: "One-of", name: "isOneOf", widget: "boolean", default: false}
+              - {label: "Made to Order", name: "isMadeToOrder", widget: "boolean", default: false}
+              - label: "Categories"
+                name: "categories"
+                widget: "select"
+                multiple: true
+                options: ["wearables", "goods", "one-of", "made-to-order", "accessories", "silver", "leather", "cotton", "wool", "ceramics", "home", "glass", "print", "base layers", "mid layers", "outer layers", "other"]
+              - {label: "Filters (tags)", name: "filters", widget: "list"}
+              - {label: "Materials", name: "materials", widget: "list"}
+              - label: "Images"
+                name: "images"
+                widget: "list"
+                field: {label: "Image", name: "image", widget: "image"}
+              - label: "Options"
+                name: "options"
+                widget: "list"
+                collapsed: true
+                fields:
+                  - {label: "Name", name: "name", widget: "string"}
+                  - {label: "Values", name: "values", widget: "list"}
+              - {label: "Description", name: "description", widget: "text"}
+      - name: "banner"
+        label: "Banner"
+        file: "data/banner.json"
+        fields:
+          - {label: "Type", name: "type", widget: "select", options: ["image","video"], default: "image"}
+          - label: "Images"
+            name: "images"
+            widget: "list"
+            required: false
+            field: {label: "Image", name: "image", widget: "image"}
+          - {label: "Video URL (mp4/webm)", name: "videoUrl", widget: "string", required: false}
